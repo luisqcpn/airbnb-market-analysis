@@ -1,0 +1,296 @@
+{
+ "city_summary": [
+  {
+   "city": "barcelona",
+   "active_listings": 9938,
+   "hosts": 2930,
+   "entire_home_share": 0.8047896961159187,
+   "pro_host_listing_share": 0.48379955725498086,
+   "pro_host_revenue_share": 0.4889156707135885,
+   "top10_host_revenue_share": 0.6331006352484848,
+   "median_price_entire_home": 231.34,
+   "median_booked_nights": 150.0,
+   "licensed_share": 0.7028577178506742,
+   "monthly_minimum_share": 0.27867822590777735
+  },
+  {
+   "city": "lisbon",
+   "active_listings": 18908,
+   "hosts": 7508,
+   "entire_home_share": 0.7904590649460546,
+   "pro_host_listing_share": 0.35852549185529936,
+   "pro_host_revenue_share": 0.3689466042636311,
+   "top10_host_revenue_share": 0.5956373754194073,
+   "median_price_entire_home": 158.0,
+   "median_booked_nights": 72.0,
+   "licensed_share": 0.9386503067484663,
+   "monthly_minimum_share": 0.004030974859446272
+  },
+  {
+   "city": "naples",
+   "active_listings": 7041,
+   "hosts": 3841,
+   "entire_home_share": 0.6805851441556597,
+   "pro_host_listing_share": 0.15594375798892202,
+   "pro_host_revenue_share": 0.11032222387517591,
+   "top10_host_revenue_share": 0.4828791423966628,
+   "median_price_entire_home": 121.03999999999999,
+   "median_booked_nights": 60.0,
+   "licensed_share": 0.8346825734980826,
+   "monthly_minimum_share": 0.01377049180327869
+  }
+ ],
+ "host_size": [
+  {
+   "city": "barcelona",
+   "host_size": "1",
+   "listing_share": 0.15586637150332058,
+   "revenue_share": 0.15072629493125367
+  },
+  {
+   "city": "barcelona",
+   "host_size": "2-4",
+   "listing_share": 0.1932984503924331,
+   "revenue_share": 0.185069583966216
+  },
+  {
+   "city": "barcelona",
+   "host_size": "5-9",
+   "listing_share": 0.16703562084926546,
+   "revenue_share": 0.1752884503889418
+  },
+  {
+   "city": "barcelona",
+   "host_size": "10+",
+   "listing_share": 0.48379955725498086,
+   "revenue_share": 0.4889156707135885
+  },
+  {
+   "city": "lisbon",
+   "host_size": "1",
+   "listing_share": 0.2416966363444045,
+   "revenue_share": 0.2428596977651761
+  },
+  {
+   "city": "lisbon",
+   "host_size": "2-4",
+   "listing_share": 0.2275756293632325,
+   "revenue_share": 0.2384850904447757
+  },
+  {
+   "city": "lisbon",
+   "host_size": "5-9",
+   "listing_share": 0.17220224243706367,
+   "revenue_share": 0.14970860752641715
+  },
+  {
+   "city": "lisbon",
+   "host_size": "10+",
+   "listing_share": 0.35852549185529936,
+   "revenue_share": 0.3689466042636311
+  },
+  {
+   "city": "naples",
+   "host_size": "1",
+   "listing_share": 0.33290725749183353,
+   "revenue_share": 0.3869249544272621
+  },
+  {
+   "city": "naples",
+   "host_size": "2-4",
+   "listing_share": 0.35094446811532454,
+   "revenue_share": 0.35328084233044743
+  },
+  {
+   "city": "naples",
+   "host_size": "5-9",
+   "listing_share": 0.1602045164039199,
+   "revenue_share": 0.14947197936711454
+  },
+  {
+   "city": "naples",
+   "host_size": "10+",
+   "listing_share": 0.15594375798892202,
+   "revenue_share": 0.11032222387517591
+  }
+ ],
+ "neighbourhoods": [
+  {
+   "city": "barcelona",
+   "neighbourhood": "la Dreta de l'Eixample",
+   "listings": 1479,
+   "median_price": 304.83500000000004,
+   "pro_host_share": 0.4719405003380663
+  },
+  {
+   "city": "barcelona",
+   "neighbourhood": "el Raval",
+   "listings": 666,
+   "median_price": 143.765,
+   "pro_host_share": 0.33483483483483484
+  },
+  {
+   "city": "barcelona",
+   "neighbourhood": "la Sagrada Fam\u00edlia",
+   "listings": 658,
+   "median_price": 252.5,
+   "pro_host_share": 0.574468085106383
+  },
+  {
+   "city": "barcelona",
+   "neighbourhood": "la Vila de Gr\u00e0cia",
+   "listings": 647,
+   "median_price": 232.0,
+   "pro_host_share": 0.4945904173106646
+  },
+  {
+   "city": "barcelona",
+   "neighbourhood": "l'Antiga Esquerra de l'Eixample",
+   "listings": 576,
+   "median_price": 265.0,
+   "pro_host_share": 0.6545138888888888
+  },
+  {
+   "city": "barcelona",
+   "neighbourhood": "Sant Antoni",
+   "listings": 569,
+   "median_price": 244.5,
+   "pro_host_share": 0.5817223198594025
+  },
+  {
+   "city": "barcelona",
+   "neighbourhood": "Sant Pere, Santa Caterina i la Ribera",
+   "listings": 543,
+   "median_price": 167.935,
+   "pro_host_share": 0.49355432780847147
+  },
+  {
+   "city": "barcelona",
+   "neighbourhood": "el Barri G\u00f2tic",
+   "listings": 529,
+   "median_price": 194.0,
+   "pro_host_share": 0.44801512287334594
+  },
+  {
+   "city": "lisbon",
+   "neighbourhood": "Santa Maria Maior",
+   "listings": 3012,
+   "median_price": 175.8,
+   "pro_host_share": 0.4073705179282869
+  },
+  {
+   "city": "lisbon",
+   "neighbourhood": "Miseric\u00f3rdia",
+   "listings": 2214,
+   "median_price": 173.2,
+   "pro_host_share": 0.4037940379403794
+  },
+  {
+   "city": "lisbon",
+   "neighbourhood": "Arroios",
+   "listings": 1565,
+   "median_price": 155.245,
+   "pro_host_share": 0.4626198083067093
+  },
+  {
+   "city": "lisbon",
+   "neighbourhood": "Cascais e Estoril",
+   "listings": 1261,
+   "median_price": 188.41500000000002,
+   "pro_host_share": 0.2831086439333862
+  },
+  {
+   "city": "lisbon",
+   "neighbourhood": "Santo Ant\u00f3nio",
+   "listings": 1127,
+   "median_price": 175.2,
+   "pro_host_share": 0.4401064773735581
+  },
+  {
+   "city": "lisbon",
+   "neighbourhood": "S\u00e3o Vicente",
+   "listings": 1040,
+   "median_price": 144.75,
+   "pro_host_share": 0.3192307692307692
+  },
+  {
+   "city": "lisbon",
+   "neighbourhood": "Estrela",
+   "listings": 759,
+   "median_price": 143.0,
+   "pro_host_share": 0.3372859025032938
+  },
+  {
+   "city": "lisbon",
+   "neighbourhood": "Avenidas Novas",
+   "listings": 649,
+   "median_price": 157.62,
+   "pro_host_share": 0.600924499229584
+  },
+  {
+   "city": "naples",
+   "neighbourhood": "San Lorenzo",
+   "listings": 1363,
+   "median_price": 109.83500000000001,
+   "pro_host_share": 0.16801173881144535
+  },
+  {
+   "city": "naples",
+   "neighbourhood": "Pendino",
+   "listings": 730,
+   "median_price": 127.0,
+   "pro_host_share": 0.13013698630136986
+  },
+  {
+   "city": "naples",
+   "neighbourhood": "San Ferdinando",
+   "listings": 628,
+   "median_price": 145.75,
+   "pro_host_share": 0.160828025477707
+  },
+  {
+   "city": "naples",
+   "neighbourhood": "Chiaia",
+   "listings": 535,
+   "median_price": 145.09,
+   "pro_host_share": 0.1588785046728972
+  },
+  {
+   "city": "naples",
+   "neighbourhood": "Montecalvario",
+   "listings": 505,
+   "median_price": 120.0,
+   "pro_host_share": 0.18415841584158416
+  },
+  {
+   "city": "naples",
+   "neighbourhood": "Avvocata",
+   "listings": 410,
+   "median_price": 118.5,
+   "pro_host_share": 0.15365853658536585
+  },
+  {
+   "city": "naples",
+   "neighbourhood": "San Giuseppe",
+   "listings": 390,
+   "median_price": 136.25,
+   "pro_host_share": 0.23333333333333334
+  },
+  {
+   "city": "naples",
+   "neighbourhood": "Porto",
+   "listings": 383,
+   "median_price": 126.0,
+   "pro_host_share": 0.1462140992167102
+  }
+ ],
+ "meta": {
+  "snapshots": {
+   "naples": "italy/campania/naples/2026-09-19",
+   "lisbon": "portugal/lisbon/lisbon/2026-09-19",
+   "barcelona": "spain/catalonia/barcelona/2026-09-17"
+  },
+  "built": "2026-12-13",
+  "source": "Inside Airbnb (CC BY 4.0)"
+ }
+}
